@@ -1,6 +1,5 @@
 ## Self Learning programs  
 [MIT's Introduction to Computer Science and Programming](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00-introduction-to-computer-science-and-programming-fall-2008/)
-
 [Free Code Camp](http://www.freecodecamp.com/)  
 [sliderule](https://www.mysliderule.com/)  
 [The Odin Project](http://www.theodinproject.com/)  
