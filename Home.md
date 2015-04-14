@@ -16,6 +16,14 @@
 
 * [Eloquent Javascript](http://eloquentjavascript.net/)
 
+## Python
+
+* [How to think like a Computer Scientist](http://interactivepython.org/courselib/static/thinkcspy/index.html)
+* [Learn Python the Hard Way](http://learnpythonthehardway.org/book/)
+
+## Ruby
+
+* [Chris Pine's Learn to program](https://pine.fm/LearnToProgram/)
 
 ## HackerRank, Algorithms, Datastructures
 
