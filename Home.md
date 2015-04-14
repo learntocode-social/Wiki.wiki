@@ -1,3 +1,15 @@
+> # Programming is learned by writing programs, [Brian Kernighan](http://en.wikipedia.org/wiki/Brian_Kernighan)
+
+Every link and resource on this page is handpicked and curated by a team of very experienced programmers. We have done the hard work of only picking the best resources for you so that you don't have to go hunting for it on the internet. Just concentrate on Learning to Code.
+
+It is very important, especially in the initial stages of learning to program that you spent as minimum time as possible on going to and fro over resources and just stick with the ones recommended here. Also, not all of it is supposed to be consumed at once. Slowly go through these materials one by one at your own pace.
+
+## How to ask Questions and get Answers
+> Google everything. I mean everything. Google your dreams, google your problems. Don't ask a question before you Google it. You'll either find the answer or you'll come up with a better question.
+> Austin Kleon, [Steal Like An Artist](http://austinkleon.com/steal/)
+* [Writing the perfect Question](http://codeblog.jonskeet.uk/2010/08/29/writing-the-perfect-question/)
+* [How to ask Questions and get Answers](http://blog.learntocode.social/2015/04/how-to-ask-questions-and-get-answers.html)
+
 ## Git and GitHub
  
 * A very basic introduction to Git and GitHub in 4 steps: [Setup Git](https://help.github.com/articles/set-up-git/), [Create a Repo](https://help.github.com/articles/create-a-repo/), [Fork a Repo](https://help.github.com/articles/fork-a-repo/), [Be Social](https://help.github.com/articles/be-social/)
