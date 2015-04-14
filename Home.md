@@ -48,3 +48,9 @@
 * [Udacity](https://www.udacity.com/)  
 * [edX](https://www.edx.org/)  
 * [Coursera](https://www.coursera.org/)  
+
+## Online Communities
+As you slowly take shape as a programmer, there are developer oriented communities out there that can help you grow and improve yourself. Just reading the discussions on [Hacker News](https://news.ycombinator.com/) in itself will affect the way you start thinking and approaching problems, and if you can participate in the discussions, the better. [/r/programming](https://reddit.com/r/programming) and [/r/learnprogramming](https://reddit.com/r/learnprogramming) tends to be on the lighter side, but have really good communities.
+
+## Offline Communities
+It is a good habit to participate in offline developer meetups. You get to meet a lot of really good programmers and have discussions and chats with them. For example in Bangalore, there is [Bangpypers](http://www.meetup.com/BangPypers/) for Python, [Bangalore Ruby User's group](http://www.meetup.com/Bangalore-Ruby-Users-Group) for Ruby, [BLRDROID](http://www.meetup.com/blrdroid/) for Android etc ... Search for your interest in [meetup.com](http://meetup.com/) and try attending one of the meetups related to your interest.
