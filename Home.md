@@ -22,5 +22,6 @@ Effeckt.css: https://h5bp.github.io/Effeckt.css/
 Loaders.css: http://connoratherton.com/loaders  
 
 ## HackerRank
-Problem solving with Algorithms and Datastructures section on [Sorting and Searching(http://interactivepython.org/runestone/static/pythonds/index.html#sorting-and-searching), [Dynamic Programming](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html), [Graph Theory](http://interactivepython.org/runestone/static/pythonds/index.html#graphs-and-graph-algorithms)  
+Problem solving with Algorithms and Datastructures section on [Sorting and Searching](http://interactivepython.org/runestone/static/pythonds/index.html#sorting-and-searching), [Dynamic Programming](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html), [Graph Theory](http://interactivepython.org/runestone/static/pythonds/index.html#graphs-and-graph-algorithms)  
+
 [Khan Academy's Algorithms track](https://www.khanacademy.org/computing/computer-science/algorithms)
