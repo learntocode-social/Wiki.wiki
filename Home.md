@@ -1,10 +1,10 @@
 ## Git and GitHub
 
-A very basic introduction to Git and GitHub:  
+A very basic introduction to Git and GitHub in 4 steps:  
 * [Setup Git](https://help.github.com/articles/set-up-git/)
 * [Create a Repo](https://help.github.com/articles/create-a-repo/)
 * [Fork a Repo](https://help.github.com/articles/fork-a-repo/)
-* [Be Social](https://help.github.com/articles/be-social/)
+[Be Social](https://help.github.com/articles/be-social/)
 
 * This Udacity course: [How to Use Git and GitHub](https://www.udacity.com/course/ud775) will prepare you with everything that you need to know to use these tools and start collaborating with other developers.
 
