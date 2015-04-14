@@ -1,3 +1,37 @@
+## Git and GitHub
+
+* A very basic introduction to Git and GitHub:
+** [Setup Git](https://help.github.com/articles/set-up-git/)
+** [Create a Repo](https://help.github.com/articles/create-a-repo/)
+** [Fork a Repo](https://help.github.com/articles/fork-a-repo/)
+** [Be Social](https://help.github.com/articles/be-social/)
+
+* This Udacity course: [How to Use Git and GitHub](https://www.udacity.com/course/ud775) will prepare you with everything that you need to know to use these tools and start collaborating with other developers.
+
+
+## HTML & CSS  
+
+* [MDN CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)  
+* [Learn CSS Layout](http://learnlayout.com/)  
+* [Effeckt.css](https://h5bp.github.io/Effeckt.css/)  
+* [Loaders.css](http://connoratherton.com/loaders)    
+
+## Javascript
+
+* [Eloquent Javascript](http://eloquentjavascript.net/)
+
+
+## HackerRank, Algorithms, Datastructures
+
+* [Math for 8 year olds, Graph theory for kids](http://jdh.hamkins.org/math-for-eight-year-olds/)
+* Problem solving with Algorithms and Datastructures section on [Sorting and Searching](http://interactivepython.org/runestone/static/pythonds/index.html#sorting-and-searching), [Dynamic Programming](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html), [Graph Theory](http://interactivepython.org/runestone/static/pythonds/index.html#graphs-and-graph-algorithms)  
+
+* [Khan Academy's Algorithms track](https://www.khanacademy.org/computing/computer-science/algorithms)
+
+## Linux and the Commandline
+
+* Increasingly, the basics of how to use Linux and the commandline is becoming essential for a working programmer. [The Linux Command Line by William Shotts](http://linuxcommand.org/tlcl.php) and published by no starch press will give you a thorough and practical introduction on how to use Linux from the commandline. You only need to go through Part 1 of the book (the first 121 pages) to understand the basics.
+
 ## Self Learning programs  
 * [MIT's Introduction to Computer Science and Programming](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00-introduction-to-computer-science-and-programming-fall-2008/)
 * [Free Code Camp](http://www.freecodecamp.com/)  
@@ -10,17 +44,3 @@
 * [Udacity](https://www.udacity.com/)  
 * [edX](https://www.edx.org/)  
 * [Coursera](https://www.coursera.org/)  
-
-
-## HTML & CSS  
-
-* [MDN CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)  
-* [Learn CSS Layout](http://learnlayout.com/)  
-* [Effeckt.css](https://h5bp.github.io/Effeckt.css/)  
-* [Loaders.css](http://connoratherton.com/loaders)  
-
-## HackerRank, Algorithms, Datastructures
-* [Math for 8 year olds, Graph theory for kids](http://jdh.hamkins.org/math-for-eight-year-olds/)
-* Problem solving with Algorithms and Datastructures section on [Sorting and Searching](http://interactivepython.org/runestone/static/pythonds/index.html#sorting-and-searching), [Dynamic Programming](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html), [Graph Theory](http://interactivepython.org/runestone/static/pythonds/index.html#graphs-and-graph-algorithms)  
-
-* [Khan Academy's Algorithms track](https://www.khanacademy.org/computing/computer-science/algorithms)
