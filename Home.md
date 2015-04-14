@@ -12,7 +12,8 @@ It is very important, especially in the initial stages of learning to program th
 * [How to ask Questions and get Answers](http://blog.learntocode.social/2015/04/how-to-ask-questions-and-get-answers.html)
 
 ## Git and GitHub
- 
+Git and GitHub are becoming indispensable tools for a Software professional. These resources will help you get up and running with using these tools effectively.
+
 * A very basic introduction to Git and GitHub in 4 steps: [Setup Git](https://help.github.com/articles/set-up-git/), [Create a Repo](https://help.github.com/articles/create-a-repo/), [Fork a Repo](https://help.github.com/articles/fork-a-repo/), [Be Social](https://help.github.com/articles/be-social/)
 
 * This Udacity course: [How to Use Git and GitHub](https://www.udacity.com/course/ud775) will prepare you with everything that you need to know to use these tools and start collaborating with other developers.
