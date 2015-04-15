@@ -39,8 +39,13 @@ Git and GitHub are becoming indispensable tools for a Software professional. The
 
 * [Chris Pine's Learn to program](https://pine.fm/LearnToProgram/)
 
-## HackerRank, Algorithms, Datastructures
+## HackerRank
 
+* Handshake: [Related blog post](http://blog.learntocode.social/2015/04/getting-an-algorithm-badge-on-hackerrank-handshake-solution.html)
+
+## Algorithms, Datastructures
+
+* [HackerRank's blog post on Computer Science for All: The Foundations](https://blog.hackerrank.com/computer-science-for-all/)
 * [Math for 8 year olds, Graph theory for kids](http://jdh.hamkins.org/math-for-eight-year-olds/)
 * Problem solving with Algorithms and Datastructures section on [Sorting and Searching](http://interactivepython.org/runestone/static/pythonds/index.html#sorting-and-searching), [Dynamic Programming](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html), [Graph Theory](http://interactivepython.org/runestone/static/pythonds/index.html#graphs-and-graph-algorithms)  
 
