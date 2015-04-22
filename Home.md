@@ -21,6 +21,7 @@ Git and GitHub are becoming indispensable tools for a Software professional. The
 
 ## HTML & CSS  
 
+* [General Assembly's HTML, CSS & Javascript hands-on tutorial](https://dash.generalassemb.ly/)
 * [Codrops CSS Reference](http://tympanus.net/codrops/2015/02/03/introducing-codrops-css-reference/)
 * [MDN CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)  
 * [Learn CSS Layout](http://learnlayout.com/)  
