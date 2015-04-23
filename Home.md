@@ -57,9 +57,10 @@ Git and GitHub are becoming indispensable tools for a Software professional. The
 
 * [Khan Academy's Algorithms track](https://www.khanacademy.org/computing/computer-science/algorithms)
 
-## Linux and the Commandline
+## Linux and the Commandline / System administration
 
 * Increasingly, the basics of how to use Linux and the commandline is becoming essential for a working programmer. [The Linux Command Line by William Shotts](http://linuxcommand.org/tlcl.php) and published by no starch press will give you a thorough and practical introduction on how to use Linux from the commandline. You only need to go through Part 1 of the book (the first 121 pages) to understand the basics.
+* [Ops School Curriculum](http://www.opsschool.org)
 
 ## Self Learning programs  
 * [MIT's Introduction to Computer Science and Programming](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00-introduction-to-computer-science-and-programming-fall-2008/)
