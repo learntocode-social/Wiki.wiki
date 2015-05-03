@@ -22,14 +22,23 @@ Git and GitHub are becoming indispensable tools for a Software professional. The
 ## HTML & CSS  
 
 * [General Assembly's HTML, CSS & Javascript hands-on tutorial](https://dash.generalassemb.ly/)
-* [Codrops CSS Reference](http://tympanus.net/codrops/2015/02/03/introducing-codrops-css-reference/)
-* [MDN CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)  
-* [Learn CSS Layout](http://learnlayout.com/)  
+* [Learn to Code HTML & CSS](http://learn.shayhowe.com/)
+* [Learn CSS Layout](http://learnlayout.com/)
+* [How to Center in CSS](http://howtocenterincss.com/)
+
+### Code Snippets
+
 * [Codrops Blueprints](http://tympanus.net/codrops/category/blueprints/)
 * [Bootsnipp](http://bootsnipp.com/)
 * [CSS-Tricks Snippets](https://css-tricks.com/snippets/)
 * [Effeckt.css](https://h5bp.github.io/Effeckt.css/)  
-* [Loaders.css](http://connoratherton.com/loaders)    
+* [Loaders.css](http://connoratherton.com/loaders) 
+* [CSS3 Animation Cheatsheet](http://www.justinaguilar.com/animations/)
+
+### Reference
+
+* [Codrops CSS Reference](http://tympanus.net/codrops/2015/02/03/introducing-codrops-css-reference/)
+* [MDN CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)  
 
 ## Javascript
 
