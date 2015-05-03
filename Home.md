@@ -29,6 +29,7 @@ Git and GitHub are becoming indispensable tools for a Software professional. The
 ### Code Snippets
 
 * [Codrops Blueprints](http://tympanus.net/codrops/category/blueprints/)
+* [CodyHouse Library](http://codyhouse.co/library/)
 * [Bootsnipp](http://bootsnipp.com/)
 * [CSS-Tricks Snippets](https://css-tricks.com/snippets/)
 * [Effeckt.css](https://h5bp.github.io/Effeckt.css/)  
