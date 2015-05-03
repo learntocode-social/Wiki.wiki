@@ -38,8 +38,10 @@ Git and GitHub are becoming indispensable tools for a Software professional. The
 ## Python
 
 * [Automate the Boring stuff with Python, Practical Programming for Total Beginners](http://automatetheboringstuff.com/)
-* [How to think like a Computer Scientist](http://interactivepython.org/courselib/static/thinkcspy/index.html)
 * [Learn Python the Hard Way](http://learnpythonthehardway.org/book/)
+* [Dive into Python](http://www.diveinto.org/python3/)
+* [How to think like a Computer Scientist](http://interactivepython.org/courselib/static/thinkcspy/index.html)
+* [Think Python](http://www.greenteapress.com/thinkpython/)
 
 ## Ruby
 
