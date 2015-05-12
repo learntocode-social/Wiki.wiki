@@ -68,14 +68,12 @@ Git and GitHub are becoming indispensable tools for a Software professional. The
 
 * Handshake: [Related blog post](http://blog.learntocode.social/2015/04/getting-an-algorithm-badge-on-hackerrank-handshake-solution.html)
 
-## Algorithms, Datastructures
-
+## Algorithms & Datastructures
+* [Khan Academy's Algorithms track](https://www.khanacademy.org/computing/computer-science/algorithms)
+* Problem solving with Algorithms and Datastructures section on [Sorting and Searching](http://interactivepython.org/runestone/static/pythonds/index.html#sorting-and-searching), [Dynamic Programming](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html), [Graph Theory](http://interactivepython.org/runestone/static/pythonds/index.html#graphs-and-graph-algorithms)
 * [HackerRank's blog post on Computer Science for All: The Foundations](https://blog.hackerrank.com/computer-science-for-all/)
 * [Math for 8 year olds, Graph theory for kids](http://jdh.hamkins.org/math-for-eight-year-olds/)
-* Problem solving with Algorithms and Datastructures section on [Sorting and Searching](http://interactivepython.org/runestone/static/pythonds/index.html#sorting-and-searching), [Dynamic Programming](http://interactivepython.org/runestone/static/pythonds/Recursion/DynamicProgramming.html), [Graph Theory](http://interactivepython.org/runestone/static/pythonds/index.html#graphs-and-graph-algorithms)  
-
-* [Khan Academy's Algorithms track](https://www.khanacademy.org/computing/computer-science/algorithms)
-
+  
 ## Linux and the Commandline / System administration
 
 * Increasingly, the basics of how to use Linux and the commandline is becoming essential for a working programmer. [The Linux Command Line by William Shotts](http://linuxcommand.org/tlcl.php) and published by no starch press will give you a thorough and practical introduction on how to use Linux from the commandline. You only need to go through Part 1 of the book (the first 121 pages) to understand the basics.
