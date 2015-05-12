@@ -58,6 +58,10 @@ Git and GitHub are becoming indispensable tools for a Software professional. The
 
 * [Chris Pine's Learn to program](https://pine.fm/LearnToProgram/)
 
+## SQL
+* [Khan Academy's interactive SQL course](https://www.khanacademy.org/computing/computer-programming/sql)
+* [Udacity's Intro to Relational Databases](https://www.udacity.com/course/intro-to-relational-databases--ud197)
+
 ## HackerRank
 
 * Handshake: [Related blog post](http://blog.learntocode.social/2015/04/getting-an-algorithm-badge-on-hackerrank-handshake-solution.html)
